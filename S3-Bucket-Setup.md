@@ -31,6 +31,7 @@ region: US East (N. Virginia) us-east-1
     }
   ]
 }
+```
 
 #####  5) Live site running (URL visible)
  http://paws-and-pixels-project1-part3-web.s3-website-us-east-1.amazonaws.com/
