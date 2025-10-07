@@ -1,6 +1,6 @@
 # Project 1 Part 3 — S3 Deployment
 
-**Deployed URL: ** <I WILL UPDATE ONCE I UPLOAD THE VIDEO ON YOUTUBE>
+**Deployed URL: ** (http://paws-and-pixels-project1-part3-web.s3-website-us-east-1.amazonaws.com/)
 
 ## Pages
 - [YouTube Link]
