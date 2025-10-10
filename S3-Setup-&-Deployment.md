@@ -5,7 +5,6 @@ AWS S3 allows you to host static websites (HTML, CSS, JavaScript, media files) w
 
 * AWS Account: Sign up [here](https://aws.amazon.com/).
 * Website Files: Ensure you have HTML, CSS, JS, and media files for your site.
-* AWS CLI (optional): For automation using the command line.
 
 Steps to Deploy Website on AWS S3
 
