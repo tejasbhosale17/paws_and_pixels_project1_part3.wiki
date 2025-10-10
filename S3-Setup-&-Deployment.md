@@ -47,3 +47,27 @@ Steps to Deploy Website on AWS S3
 
 5.Access Your Website
 Once hosting is enabled, visit your website URL: http://paws-pixels-project1-part3.s3-website-us-east-1.amazonaws.com
+
+## Deployment Screenshots
+<img width="1268" height="693" alt="ss bucket" src="https://github.com/user-attachments/assets/dd573e16-e787-4cd2-93f1-93a9cf543362" />
+
+
+<img width="1616" height="720" alt="object contents" src="https://github.com/user-attachments/assets/5b18fd1b-78b2-4c1e-ab6b-ba2af748cfc9" />
+
+
+<img width="1574" height="747" alt="enable static website setting" src="https://github.com/user-attachments/assets/6b9a125b-6c9a-4c62-b4b6-36525d355907" />
+
+
+<img width="1339" height="770" alt="permissions ss" src="https://github.com/user-attachments/assets/8d3d4e9e-d62b-4b8f-b914-a711f677b58b" />
+
+
+<img width="1635" height="852" alt="signin page ss" src="https://github.com/user-attachments/assets/6c8ae62d-4f3e-47b9-9449-e0759740e01a" />
+
+
+<img width="1579" height="956" alt="home page ss" src="https://github.com/user-attachments/assets/779fe06f-a499-42eb-b292-ebc7af4aa895" />
+
+
+<img width="1621" height="958" alt="about page ss" src="https://github.com/user-attachments/assets/4e0cd558-ea7c-4654-b938-3d3165030161" />
+
+
+<img width="1624" height="984" alt="contact page ss" src="https://github.com/user-attachments/assets/93b84fc5-6316-4e4a-9e60-a5e0e49eea35" />
