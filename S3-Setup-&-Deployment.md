@@ -44,9 +44,9 @@ Steps to Deploy Website on AWS S3
     ]
 }
 * Why this policy?
-* * s3:GetObject → Allows users to read or download website files.
-* * "Principal": "*" → Makes files publicly accessible to all users.
-* * "/*" → Ensures the policy applies to all objects inside the bucket.
+  * s3:GetObject → Allows users to read or download website files.
+  * "Principal": "*" → Makes files publicly accessible to all users.
+  * "/*" → Ensures the policy applies to all objects inside the bucket.
 
 5.Access Your Website
 Once hosting is enabled, visit your website URL: http://paws-pixels-project1-part3.s3-website-us-east-1.amazonaws.com
