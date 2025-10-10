@@ -10,4 +10,4 @@
 
 **Notes**
 - Deployed URL: <I will update once I upload it on YouTube>
-- Main pages shown: Home, Sign in (and others if applicable)
+- Main pages shown: Home, About, Contact, Sign in
