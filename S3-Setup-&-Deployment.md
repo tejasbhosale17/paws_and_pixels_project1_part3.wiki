@@ -51,6 +51,18 @@ Steps to Deploy Website on AWS S3
 5.Access Your Website
 Once hosting is enabled, visit your website URL: http://paws-pixels-project1-part3.s3-website-us-east-1.amazonaws.com
 
+## Cost Analysis
+* Total Website Size: ~10 MB (0.01 GB).
+     Storage Cost: $0.023 per GB/month → 0.01 GB × $0.023 = $0.00023/month (less than a cent).
+* Data Transfer Out:
+     AWS provides 100 GB/month free of data transfer to the internet.
+     A 10 MB site can serve roughly 10,000 visits before exceeding the free limit.
+* Requests:
+     GET/PUT requests cost only fractions of a cent per 1,000 requests.
+* Estimated Monthly Cost:
+     ~$0.00–$0.05/month for light to moderate traffic.
+
+
 ## Deployment Screenshots
 <img width="1268" height="693" alt="ss bucket" src="https://github.com/user-attachments/assets/dd573e16-e787-4cd2-93f1-93a9cf543362" />
 
