@@ -9,5 +9,5 @@
 - Brief cost discussion and issues/fixes
 
 **Notes**
-- Deployed URL: (https://www.youtube.com/watch?v=YD2FTdsUWag)
+- Deployed URL: (http://paws-pixels-project1-part3.s3-website-us-east-1.amazonaws.com/)
 - Main pages shown: Home, About, Contact, Sign in
