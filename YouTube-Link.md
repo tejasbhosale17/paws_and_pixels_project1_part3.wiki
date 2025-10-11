@@ -1,6 +1,6 @@
 # YouTube Link
 
-▶ **Video:** <I will update once I upload it on YouTube>
+▶ **Video:** [(https://www.youtube.com/watch?v=YD2FTdsUWag)]
 
 **What’s in the video**
 - S3 bucket creation and static website hosting enablement
@@ -9,5 +9,5 @@
 - Brief cost discussion and issues/fixes
 
 **Notes**
-- Deployed URL: <I will update once I upload it on YouTube>
+- Deployed URL: [(https://www.youtube.com/watch?v=YD2FTdsUWag)]
 - Main pages shown: Home, About, Contact, Sign in
