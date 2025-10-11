@@ -11,3 +11,4 @@
 - Set index = `index.html`.
 - Public read via bucket policy.
 - Repo contains all HTML/CSS/JS.
+- YouTube Video Link: https://www.youtube.com/watch?v=YD2FTdsUWag
